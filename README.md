@@ -40,7 +40,8 @@ Disfruto transformar ideas complejas en código limpio, modular y mantenible, si
 
 ### 📊 Mis Estadísticas de GitHub
 
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical" alt="Estadísticas de GitHub de Adrian" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical" alt="Racha de contribuciones" />
-</p>
+![Estadísticas de Adrian](https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical)
+![Racha de contribuciones](https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical)
+
+---
+*“Escribir código limpio no es solo hacer que funcione, es hacer que sea fácil de mantener para tu 'yo' del futuro.”*
