@@ -14,6 +14,15 @@ Disfruto transformar ideas complejas en código limpio, modular y mantenible, si
 - **Herramientas de Desarrollo:** Git | GitHub | PhpStorm | WebStorm | Kiro 
 
 ---
+### 🛠️ Proyectos y Experiencia Reciente
+
+* **Sistemas Backend de Alta Disponibilidad (THEEGG BITS & BYTES)** Diseño y optimización de arquitecturas backend empresariales utilizando **PHP (Laravel)** y **Node.js**. Enfoque en la refactorización de lógica de negocios compleja, migración de sistemas basados en clases a motores de reglas eficientes impulsados por bases de datos, y optimización de consultas para alta carga de usuarios.
+
+* **E-commerce & Aplicaciones Modernas (Proyectos Seleccionados)** Desarrollo punta a punta de plataformas web de alto impacto, incluyendo sistemas de reserva con flujos de pago automatizados y proyectos modernos de comercio electrónico (**Toget**) utilizando **React** para interfaces fluidas y arquitecturas serverless eficientes con **Supabase**.
+
+* **Desarrollo Full-Stack Internacional (Lyncros & Consultoría Remota)** Más de 8 años construyendo soluciones robustas para empresas en Chile, Argentina y Honduras. Integración de arquitecturas desacopladas utilizando **Angular** y **Vue.js** en el frontend, conectadas de forma eficiente a APIs RESTful y bases de datos relacionales robustas (MySQL/PostgreSQL).
+  
+---
 
 ### 🛠️ ¿En qué estoy trabajando actualmente?
 
