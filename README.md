@@ -31,8 +31,7 @@ Disfruto transformar ideas complejas en código limpio, modular y mantenible, si
 
 ### 📊 Mis Estadísticas de GitHub
 
-```xml
 <p align="center">
-  <img src="[https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical](https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical)" alt="Estadísticas de GitHub de Adrian" />
-  <img src="[https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical](https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical)" alt="Racha de contribuciones" />
+  <img src="https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical" alt="Estadísticas de GitHub de Adrian" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical" alt="Racha de contribuciones" />
 </p>
