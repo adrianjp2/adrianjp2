@@ -1,3 +1,46 @@
+# Hi there! I'm Adrian Perez 👋 (Full-Stack Web Developer)
+
+A passionate Full-Stack Developer specialized in building robust, scalable, and highly efficient web applications. My core expertise lies in backend architecture using **PHP (Laravel)** and **Node.js (NestJS)**, paired with building dynamic user interfaces using **Vue.js** and **Angular**.
+
+I thrive on transforming complex business logic into clean, modular, and maintainable code, always prioritizing development best practices and performance optimization.
+
+---
+
+### 🚀 Tech Stack & Tools
+
+- **Backend:** PHP (Laravel) | Node.js | TypeScript | NestJS
+- **Frontend:** JavaScript (ES6+) | Vue.js | Angular | HTML5 | CSS3 | Tailwind CSS
+- **Databases & Cloud:** MySQL / PostgreSQL | Supabase | RESTful APIs
+- **Development Tools:** Git | GitHub | PhpStorm | WebStorm
+
+---
+
+### 🛠️ Featured Projects & Experience
+
+* **High-Availability Backend Systems (THEEGG BITS & BYTES)** Designed and optimized enterprise-level backend architectures utilizing **PHP (Laravel)** and **Node.js**. Focused on refactoring complex business logic, migrating legacy class-based systems into efficient database-driven rule engines, and tuning database queries to handle high-traffic environments.
+
+* **E-commerce & Modern Web Apps (Selected Projects)** End-to-end development of high-impact web platforms, including booking systems with automated payment flows and modern e-commerce projects (**Toget**) using **React** for seamless user experiences and serverless, efficient architectures powered by **Supabase**.
+
+* **International Full-Stack Development (Lyncros & Remote Consulting)** Over 8 years of experience building reliable software solutions for companies across Chile, Argentina, and Honduras. Expert in integrating decoupled architectures using **Angular** and **Vue.js** on the frontend, seamlessly connected to RESTful APIs and robust relational databases (MySQL/PostgreSQL).
+
+---
+
+### 📫 Connect with me
+
+- 💼 **LinkedIn:** [Your LinkedIn Link Here]
+- ✉️ **Email:** [Your Tech Contact Email Here]
+
+---
+
+### 📊 My GitHub Stats
+
+![Adrian's GitHub Stats](https://github-readme-stats.vercel.app/api?username=adrianjp2&show_icons=true&theme=radical)
+![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=adrianjp2&theme=radical)
+
+---
+*“Writing clean code is not just about making it work; it’s about making it easy to maintain for your future self.”*
+
+---------------------------------------------------------------------------------------------------------------------------------------------------------------------
 # ¡Hola! Soy Adrian Perez 👋 (Full-Stack Web Developer)
 
 Desarrollador Full-Stack apasionado por construir aplicaciones web robustas, escalables y eficientes. Me especializo en el ecosistema backend con **PHP (Laravel)** y **Node.js (NestJS)**, combinado con interfaces de usuario interactivas usando **Vue.js** y **Angular**. 
